@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chúc mừng 20/10 - Lớp 11A2</title>
+
+  <!-- Font chữ -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #ffe6f0;
+      font-family: "Poppins", sans-serif;
+      color: #ff4d88;
+      text-align: center;
+      margin: 0;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-top: 40px;
+      animation: fadeIn 2s ease-in-out;
+      line-height: 1.5;
+    }
+
+    .slideshow-container {
+      position: relative;
+      max-width: 850px;
+      margin: 40px auto;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      border-radius: 20px;
+    }
+
+    .fade {
+      animation-name: fade;
+      animation-duration: 1.5s;
+    }
+
+    @keyframes fade {
+      from {opacity: 0.4;}
+      to {opacity: 1;}
+    }
+
+    .gallery {
+      display: none;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      opacity: 0;
+      transition: opacity 2s ease-in;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .message {
+      background: white;
+      padding: 30px;
+      margin: 50px auto;
+      max-width: 750px;
+      border-radius: 25px;
+      box-shadow: 0 0 25px rgba(255, 182, 193, 0.5);
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .message h2 {
+      font-family: "Dancing Script", cursive;
+      font-size: 1.8rem;
+      color: #ff5c8d;
+      margin-bottom: 15px;
+    }
+
+    .message p {
+      font-family: "Dancing Script", "Poppins", sans-serif;
+      font-size: 1.3rem;
+      line-height: 1.8;
+      text-align: justify;
+      background: linear-gradient(90deg, #ff69b4, #ffa6c9, #ffd1dc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .falling {
+      position: fixed;
+      top: -10px;
+      width: 10px;
+      height: 10px;
+      background: #ffb6c1;
+      opacity: 0.8;
+      border-radius: 50%;
+      animation: fall linear infinite;
+      z-index: 999;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh);
+        opacity: 0;
+      }
+    }
+
+    footer {
+      font-size: 14px;
+      color: #ff80aa;
+      margin-bottom: 25px;
+      opacity: 0.8;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    /* Bảng mở đầu */
+    #startOverlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(255, 182, 193, 0.9);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: white;
+      font-size: 1.5rem;
+      z-index: 10000;
+      cursor: pointer;
+      backdrop-filter: blur(5px);
+      animation: fadeIn 1s ease-in-out;
+      text-align: center;
+      padding: 20px;
+    }
+
+    #startOverlay:hover {
+      background: rgba(255, 105, 180, 0.9);
+      transition: 0.5s;
+    }
+
+    #startOverlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 1s ease-out;
+    }
+
+    /* Responsive cho điện thoại */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 1.5rem;
+        margin: 20px 10px;
+      }
+
+      .slideshow-container {
+        max-width: 95%;
+        margin: 20px auto;
+      }
+
+      .slide {
+        height: 250px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+      }
+
+      .gallery img {
+        height: 250px;
+      }
+
+      .message {
+        margin: 20px 10px;
+        padding: 20px;
+        font-size: 1rem;
+      }
+
+      .message p {
+        font-size: 1.1rem;
+      }
+
+      #startOverlay {
+        font-size: 1.2rem;
+      }
+
+      footer {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Bảng chạm để bắt đầu -->
+  <div id="startOverlay">
+    🌸 Hãy chạm vào đây để bắt đầu điều bất ngờ 🌸
+  </div>
+
+  <h1>💐 Chúc mừng Ngày Phụ Nữ Việt Nam 20/10 💐<br />Lớp 11A2 thân yêu</h1>
+
+  <!-- Nhạc nền -->
+  <audio id="bgm" loop>
+    <source src="Thằng Điên - Justatee x Phương Ly _ Piano Cover.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Slide ảnh -->
+  <div class="slideshow-container">
+    <img class="slide fade" src="z5951200342390_fc0a59cda1cca0cf61d62723c82d5413.jpg" />
+    <img class="slide fade" src="z5951574805068_f675c6d96011106520fd811cac00f592.jpg" />
+    <img class="slide fade" src="z5951867210979_700dbc776115c2933c4098c44b8286a2.jpg" />
+    <img class="slide fade" src="z7122736084960_9688a13ad913b2f5ab1da6ebef207328.jpg" />
+  </div>
+
+  <!-- Bộ sưu tập -->
+  <div class="gallery" id="gallery">
+    <img src="z5951200342390_fc0a59cda1cca0cf61d62723c82d5413.jpg" alt="Kỷ niệm 1" />
+    <img src="z5951574805068_f675c6d96011106520fd811cac00f592.jpg" alt="Kỷ niệm 2" />
+    <img src="z5951867210979_700dbc776115c2933c4098c44b8286a2.jpg" alt="Kỷ niệm 3" />
+    <img src="z7122736084960_9688a13ad913b2f5ab1da6ebef207328.jpg" alt="Kỷ niệm 4" />
+  </div>
+
+  <!-- Lời chúc -->
+  <div class="message">
+    <h2>🌸 Gửi đến những bông hoa xinh đẹp của 11A2 🌸</h2>
+    <p>
+      Ngày 20/10 – một ngày thật đặc biệt để dành tặng cho những người con gái tuyệt vời nhất.
+      Các bạn nữ 11A2 à, cảm ơn vì đã luôn là những gam màu tươi sáng tô điểm cho bức tranh lớp mình. 
+      Nhờ có các bạn, mỗi ngày đến lớp đều trở nên nhẹ nhàng, vui vẻ và đáng nhớ hơn rất nhiều.
+      <br><br>
+      Chúc các bạn luôn giữ nụ cười rạng rỡ, trái tim ấm áp và tâm hồn dịu dàng như chính cách mà các bạn mang niềm vui đến cho mọi người.
+      Dù thời gian có trôi, mong rằng tình bạn của chúng ta vẫn luôn nguyên vẹn như những kỷ niệm hôm nay – giản dị nhưng thật đẹp và khó quên.
+      <br><br>
+      Chúc tất cả những “đóa hoa 11A2” luôn hạnh phúc, tự tin và tỏa sáng theo cách riêng của mình 💐
+    </p>
+  </div>
+
+  <footer>Cre by npmd 💫</footer>
+
+  <script>
+    // Hiệu ứng hoa rơi
+    function createFalling() {
+      const el = document.createElement("div");
+      el.classList.add("falling");
+      el.style.left = Math.random() * 100 + "vw";
+      el.style.animationDuration = Math.random() * 3 + 2 + "s";
+      el.style.background = ["#ffb6c1", "#ffc0cb", "#ffe4e1"][Math.floor(Math.random() * 3)];
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 5000);
+    }
+
+    // Slide
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName("slide");
+    const gallery = document.getElementById("gallery");
+    function showSlides() {
+      for (let i = 0; i < slides.length; i++) slides[i].style.display = "none";
+      slideIndex++;
+      if (slideIndex > slides.length) {
+        document.querySelector(".slideshow-container").style.display = "none";
+        gallery.style.display = "grid";
+        setTimeout(() => (gallery.style.opacity = 1), 100);
+        return;
+      }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 1800);
+    }
+
+    // Khi người xem nhấn vào bảng mở đầu
+    const startOverlay = document.getElementById("startOverlay");
+    const bgm = document.getElementById("bgm");
+
+    startOverlay.addEventListener("click", () => {
+      startOverlay.classList.add("hidden");
+      setTimeout(() => startOverlay.remove(), 1000);
+      bgm.volume = 0.6;
+      bgm.play();
+      setInterval(createFalling, 200);
+      setTimeout(showSlides, 250);
+    });
+  </script>
+</body>
+</html>
